@@ -1,5 +1,3 @@
-# SESSION 1
-
 During this session, we documented a lot about the functioning of the device.
 As we found a proper documentation, we decided to analyse the given code, and to distribute tasks between us.
 
