@@ -9,3 +9,4 @@ The following tasks that were impacted :
 ### Daily's tasks
    - Implementation of MinMax algorithm : Juliette DUPOUY and Chiheb NASRI (3h approx.)
    - Implementation of a FEN : Clement DECOOPMAN (4h approx.)
+   - SVG rendering : Mohamed COUILBALY (1h)
