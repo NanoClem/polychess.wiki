@@ -6,6 +6,6 @@ The following tasks that were impacted :
    -  "Implement an AI" was too imprecise written like this, so we chose to do it step by step (MinMax, AlphaBeta, ...)
 
 
-Here is the tasks assigned to each person for today :
+### Daily's tasks
    - Implementation of MinMax algorithm : Juliette DUPOUY and Chiheb NASRI (4h approx.)
    - Documentation and implementation of a FEN : Clement DECOOPMAN (4h approx.)
