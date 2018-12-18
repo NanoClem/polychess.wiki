@@ -7,5 +7,5 @@ The following tasks that were impacted :
 
 
 Here is the tasks assigned to each person for today :
-   - Implementation of MinMax algorithm : Juliette DUPOUY and Chiheb NASRI (2h approx.)
-   - Documentation and implementation of a FEN : Clement DECOOPMAN (2h approx.)
+   - Implementation of MinMax algorithm : Juliette DUPOUY and Chiheb NASRI (4h approx.)
+   - Documentation and implementation of a FEN : Clement DECOOPMAN (4h approx.)
